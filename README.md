@@ -1,2 +1,2 @@
 # Slovak-Railway-Dispetcher-Sim
-Open-source Slovak railway station announcement simulator and community voice pack database built with real recordings.
+OpenSRDS je otvorený projekt a komunitná databáza nahrávok pre Slovak Railway Dispatcher Simulator (SRDS). Združuje autentické nahrávky staničných hlásení zo slovenských železničných staníc, ktoré sú rozdelené do presných chronologických segmentov (zvučky, upozornenia, kategórie, čísla a názvy vlakov, dopravcovia, smery, odchody a stavy ako meškanie či príchod). Segmenty sú zabalené do sťahovateľných a aktualizovateľných .srds balíkov s overovaním SHA-256, vďaka čomu ich aplikácia SRDS dokáže plynule spájať bez medzier a simulovať prácu dispečera.
